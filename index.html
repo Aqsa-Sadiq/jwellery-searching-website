@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>searching  object</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- header -->
+    <header>
+<img src="Screenshot 2025-07-30 204324.png">
+    </header> 
+
+    <!-- image slider -->
+     <div class="img-slider">
+        <figure>
+            <div class="my-slide">
+<h1>ELEGANT & EXCLUSIVE JWELLERY</h1>
+<img src="2F0EF81B-466C-478F-A157-0178460AB54E.jpg">
+            </div>
+
+             <div class="my-slide">
+<h1>ELEGANT & EXCLUSIVE JWELLERY</h1>
+<img src="BB9FB7DE-E833-4A5C-88CB-413FE27F5F69.jpg">
+            </div>
+
+             <div class="my-slide">
+<h1>ELEGANT & EXCLUSIVE JWELLERY</h1>
+<img src="https://www.zevargram.com.pk/cdn/shop/files/IMG-3889.jpg?v=1693321265&width=493">
+            </div>
+
+             <div class="my-slide">
+<h1>ELEGANT & EXCLUSIVE JWELLERY</h1>
+<img src="2a2fef60bc17f6728485353517947416.jpg">
+            </div>
+
+            
+        </figure>
+
+      </div>
+      <!-- searching jwellery -->
+      <div>
+        <h2 class="searchText">search by categories</h2>
+        <select class="selectCategories" onchange="selectcategories()" id="categories">
+          <option value="">select categories</option>
+        </select>  
+      
+        <h2 class="searchText">search articles</h2>
+        <select class="articles" id="articles">
+          <option value="">select articles</option>
+        </select>  
+      </div>  
+<!-- set details -->
+      <div id="setDetails"></div>
+
+
+    <!-- shop by collection -->
+     <h1>SHOP BY COLLECTION</h1> 
+
+     <!-- card-container -->
+
+     <div class="card-container">
+
+<!-- jwellery-cards -->
+<a href="https://www.zevargram.com.pk/collections/polki" class="jwell-card">
+  <img src="2C6C4EF2-A8CB-4A01-A327-60041940A200.webp" alt="Deluxe Polki"
+  onmouseover="src='https://www.zevargram.com.pk/cdn/shop/files/image_25a4baa3-04b1-4c79-8251-f6fce83b1e57.jpg?v=1682612088&width=600'"
+  onmouseout="src='2C6C4EF2-A8CB-4A01-A327-60041940A200.webp'">
+  <h2>Deluxe Polki</h2>
+</a>
+
+<a href="https://www.zevargram.com.pk/collections/matha-patti-sheesh-patti" class="jwell-card">
+  <img src="386D50AA-8EFB-48CB-AAF7-79E798A9AA70.webp" alt="Matha Patti"
+  onmouseover="src='https://www.zevargram.com.pk/cdn/shop/files/42B2E152-6BC3-424E-AEEF-A9A6DFBDA12F.jpg?v=1741017324&width=600'"
+  onmouseout="src='386D50AA-8EFB-48CB-AAF7-79E798A9AA70.webp'">
+  <h2>Matha Patti</h2>
+</a>
+
+<a href="https://www.zevargram.com.pk/collections/zircon-sets" class="jwell-card">
+  <img src="F1CB8E3F-8589-49F5-BDA0-522AEF647766.webp" alt="American Diamante"
+  onmouseover="src='https://www.zevargram.com.pk/cdn/shop/files/IMG-3885.jpg?v=1693322569&width=1946'"
+  onmouseout="src='F1CB8E3F-8589-49F5-BDA0-522AEF647766.webp'">
+  <h2>American Diamante</h2>
+</a>
+
+<a href="https://www.zevargram.com.pk/collections/hyderabadi-heritage" class="jwell-card">
+  <img src="IMG_0888.webp" alt="Hyderabadi Heritage"
+  onmouseover="src='https://www.zevargram.com.pk/cdn/shop/files/F94825D0-D5F2-4908-A27C-C9668B718E5B.jpg?v=1734431810&width=120'"
+  onmouseout="src='IMG_0888.webp'">
+  <h2>Hyderabadi Heritage</h2>
+</a>
+
+<a href="https://www.zevargram.com.pk/collections/thappa-kundan" class="jwell-card">
+  <img src="32EBE253-568F-457C-AD20-8AC76BE928F3.webp" alt="Thappa Deluxe"
+  onmouseover="src='https://www.zevargram.com.pk/cdn/shop/files/image_a07854b2-6be5-49c6-b507-ee8c8ae62c16.jpg?v=1685108294&width=600'"
+  onmouseout="src='32EBE253-568F-457C-AD20-8AC76BE928F3.webp'">
+  <h2>Thappa Deluxe</h2>
+</a>
+
+<a href="https://www.zevargram.com.pk/collections/earrings-and-bindiya-set" class="jwell-card">
+  <img src="380A1931-D955-494F-89B4-A21E73C8B14E.webp" alt="Earrings and Bindiya"
+  onmouseover="src='https://www.zevargram.com.pk/cdn/shop/files/image_214cb82d-7a11-49dc-9bbb-fed7712430e7.jpg?v=1684085159&width=493'"
+  onmouseout="src='380A1931-D955-494F-89B4-A21E73C8B14E.webp'">
+  <h2>Earrings and Bindiya</h2>
+</a>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-left">
+      <p>&copy; 2025 Zevargram. All rights reserved.</p>
+      <p>Contact us at 
+        <a href="mailto:zevargram3@gmail.com">zevargram3@gmail.com</a>
+      </p>
+    </div>
+
+     <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <p>&copy; 2025 Zevargram. All rights reserved.</p>
+        <p>Contact us at 
+          <a href="mailto:zevargram3@gmail.com">zevargram3@gmail.com</a>
+        </p>
+      </div>
+<footer>
+      <div class="footer-center">
+        <p>Follow us on</p>
+        <a href="https://www.facebook.com/zevargram" target="_blank">Facebook</a> | 
+        <a href="https://www.instagram.com/zevargram" target="_blank">Instagram</a> | 
+        <a href="https://www.twitter.com/zevargram" target="_blank">Twitter</a>
+      </div>
+
+      <div class="footer-right">
+        <p>Quick Links</p>
+        <a href="/about.html">About Us</a> | 
+        <a href="/privacy.html">Privacy Policy</a> | 
+        <a href="/terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+<script src="app.js"></script>
+</body>
+</html>
